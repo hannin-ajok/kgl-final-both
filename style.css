@@ -1,0 +1,66 @@
+/* This sets the general look of the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4; /* Light grey background so it's easy on the eyes */
+  margin: 0;
+  padding: 20px;
+  background-image: url("./images/grains-inoder.png"); /* Adding a subtle background image */
+  background-size: cover; /* Make sure image covers the whole background */
+}
+
+/* Styling the Header */
+header {
+  background-color: #2e7d32; /* A nice "Grocery Green" */
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* centers forms and gives them white boxes */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Adds a little shadow to make it pop */
+}
+
+/* Making the forms look neat */
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #333;
+  border-bottom: 2px solid #2e7d32;
+  padding-bottom: 5px;
+}
+
+/* Styling the input boxes */
+input {
+  display: block;
+  width: 95%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Making the buttons look clickable */
+button {
+  background-color: #2e7d32;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #1b5e20; /* Darker green when you hover over it */
+}
